@@ -1,13 +1,14 @@
 {
     "1446124371297959966": {
         "embed": {
-            "title": "a",
-            "description": "aa",
+            "title": "test",
+            "description": "かざねねねねねね",
             "color": "#0099ff",
             "footer": null
         },
         "enabled": true,
-        "createdAt": "2025-12-26T16:00:57.806Z",
-        "createdBy": "1088020702583603270"
+        "createdAt": "2025-12-26T16:36:37.916Z",
+        "createdBy": "1088020702583603270",
+        "lastMessageId": "1454150940142862386"
     }
 }
